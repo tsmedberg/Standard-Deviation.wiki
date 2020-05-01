@@ -1,5 +1,3 @@
-
-### Input syntax
 An input string follows the syntax: `item1, item2, item3...`
 
 An item is a value with an optionally provided frequency. An item follows the syntax: `VALUE*FREQUENCY`
