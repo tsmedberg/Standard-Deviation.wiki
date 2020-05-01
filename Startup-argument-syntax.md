@@ -1,5 +1,3 @@
-
-### Startup argument syntax
 `Standard-Deviation-X-X.exe <OPTIONAL ARGUMENTS>`
 |Argument|Description|
 |:-------|:----------|
